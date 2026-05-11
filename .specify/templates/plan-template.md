@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] Specification includes prioritized, independently testable user stories with a clear P1 MVP.
+- [ ] Requirements, acceptance scenarios, and success criteria are measurable or directly verifiable.
+- [ ] Technical context is complete, with unresolved decisions marked as NEEDS CLARIFICATION.
+- [ ] Design uses the simplest viable architecture; added complexity is justified in Complexity Tracking.
+- [ ] Validation approach maps to each user story and documents automated or manual checks.
+- [ ] Tasks and artifacts will remain traceable to requirements, user stories, and concrete file paths.
 
 ## Project Structure
 

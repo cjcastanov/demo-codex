@@ -10,7 +10,7 @@
 <!--
   IMPORTANT: User stories should be PRIORITIZED as user journeys ordered by importance.
   Each user story/journey must be INDEPENDENTLY TESTABLE - meaning if you implement just ONE of them,
-  you should still have a viable MVP (Minimum Viable Product) that delivers value.
+  you should still have a viable MVP (Minimum Viable Product) that delivers observable user value.
   
   Assign priorities (P1, P2, P3, etc.) to each story, where P1 is the most critical.
   Think of each story as a standalone slice of functionality that can be:
@@ -65,7 +65,7 @@
 
 [Add more user stories as needed, each with an assigned priority]
 
-### Edge Cases
+### Edge Cases and Risks
 
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
@@ -74,6 +74,7 @@
 
 - What happens when [boundary condition]?
 - How does system handle [error scenario]?
+- What security, privacy, accessibility, observability, or performance risks are in scope?
 
 ## Requirements *(mandatory)*
 
@@ -108,6 +109,11 @@
 -->
 
 ### Measurable Outcomes
+
+<!--
+  CONSTITUTION CHECK: Each criterion must be measurable or directly verifiable,
+  technology-agnostic, and tied to user value or risk reduction.
+-->
 
 - **SC-001**: [Measurable metric, e.g., "Users can complete account creation in under 2 minutes"]
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
